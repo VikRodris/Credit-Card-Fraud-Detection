@@ -51,8 +51,8 @@ O foco atual **não é modelagem**, mas sim entender a fundo os dados: qualidade
 - **Pandas** — manipulação de dados
 - **NumPy** — operações numéricas
 - **Matplotlib / Seaborn** — visualizações
-- **Ambiente google colab Notebook** — ambiente de análise
+- **Ambiente vscode com jupiter notebook** — ambiente de análise
 
 ---
 
-## 📁 Estrutura do Repositório
+
